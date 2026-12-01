@@ -1,11 +1,12 @@
-<div align="center">
+# KothaHub Android App
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+## গিটহাব থেকে সরাসরি ফোনে ইনস্টল করার নিয়ম (Direct Phone Install from GitHub)
 
-  <h1>Built with AI Studio</h2>
+1. প্রজেক্টটি **GitHub**-এ পুশ করুন (AI Studio-এর **Push to GitHub** বাটন থেকে সরাসরি পুশ করতে পারেন)।
+2. পুশ করার পর GitHub রিপোজিটরির **Actions** ট্যাবে গেলে **Build KothaHub APK** অটোমেটিক চলতে দেখবেন (২–৩ মিনিট সময় লাগবে)।
+3. বিল্ড শেষ হলে আপনার GitHub রিপোজিটরির **Releases** সেকশনে (ডানদিকে **Releases → Latest**) যান, অথবা ফোনের ব্রাউজার থেকে এই লিংকে যান:
+   `https://github.com/<YOUR_USERNAME>/<YOUR_REPO>/releases/latest/download/KothaHub.apk`
+4. **`KothaHub.apk`** ডাউনলোড করে ফাইলটিতে ট্যাপ করুন এবং **Install** দিন (প্রথমবার চাইলে **Allow from this source** অন করুন)।
 
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+### ম্যানুয়ালি নতুন বিল্ড চালাতে চাইলে
+GitHub-এ **Actions → Build KothaHub APK → Run workflow** চাপলে সাথে সাথেই নতুন APK তৈরি হয়ে **Releases**-এ আপডেট হয়ে যাবে।
